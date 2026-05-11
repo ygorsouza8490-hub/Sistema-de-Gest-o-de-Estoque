@@ -1,6 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
 
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
 
-<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" />
+    <top>
+        <AnchorPane prefHeight="50.0" prefWidth="800.0" style="-fx-background-color: #054685;" BorderPane.alignment="CENTER">
+
+            <children>
+
+                <ImageView fitHeight="40.0" fitWidth="100.0" pickOnBounds="true" preserveRatio="true" AnchorPane.leftAnchor="5.0" AnchorPane.topAnchor="5.0">
+
+                    <image>
+                        <Image url="@imagem/Logo%20branca%20Senac.png" />
+                    </image>
+
+                </ImageView>
+
+                <Label alignment="CENTER" layoutY="15.0" text="Sistema de Gerenciamento de Estoque da Cozinha" textFill="WHITE" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+
+                    <font>
+                        <Font name="Arial" size="18.0" />
+                    </font>
+
+                </Label>
+
+            </children>
+
+        </AnchorPane>
+    </top>
+   <left>
+      <VBox alignment="TOP_CENTER" prefHeight="550.0" prefWidth="200.0" spacing="15.0" style="-fx-background-color: #8daccb;" styleClass="painel-lateral" BorderPane.alignment="CENTER">
+         <children>
+            <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="185.0" styleClass="btn-padrao" stylesheets="@css/estilo.css" text="Utensílios">
+               <font>
+                  <Font name="Bodoni MT" size="17.0" />
+               </font>
+               <padding>
+                  <Insets right="25.0" />
+               </padding>
+               <graphic>
+                  <ImageView fitHeight="20.0" fitWidth="35.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@imagem/utensilio.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+               <VBox.margin>
+                  <Insets bottom="30.0" top="10.0" />
+               </VBox.margin>
+            </Button>
+            <Region VBox.vgrow="ALWAYS" />
+            <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="100.0" styleClass="btn-sair" stylesheets="@css/estilo.css" text="Sair">
+               <VBox.margin>
+                  <Insets bottom="10.0" />
+               </VBox.margin>
+            </Button>
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0" styleClass="painel-center" BorderPane.alignment="CENTER">
+         <children>
+            <Button layoutX="418.0" layoutY="48.0" mnemonicParsing="false" prefHeight="28.0" prefWidth="199.0" styleClass="btn-sair" stylesheets="@css/estilo.css" text="Editar" />
+            <TableView layoutX="30.0" layoutY="88.0" prefHeight="422.0" prefWidth="540.0">
+              <columns>
+                <TableColumn prefWidth="135.0" text="Descrição" />
+                <TableColumn prefWidth="135.0" text="Utensílios" />
+                  <TableColumn prefWidth="135.0" text="Quantidade" />
+                  <TableColumn prefWidth="135.0" text="Excluir" />
+              </columns>
+            </TableView>
+            <Button graphicTextGap="0.0" layoutX="459.0" layoutY="48.0" mnemonicParsing="false" prefHeight="28.0" prefWidth="92.0" styleClass="btn-sair" stylesheets="@css/estilo.css" text="Adicionar" />
+         </children>
+      </AnchorPane>
+   </center>
+
+</BorderPane>
